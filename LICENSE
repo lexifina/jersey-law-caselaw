@@ -1,0 +1,8 @@
+Lexifina's arrangement of this repository (its layout, file headers, commit records, indexes and tools) is dedicated to the public domain under CC0 1.0 Universal: https://creativecommons.org/publicdomain/zero/1.0/
+
+The judgments are official texts of the courts:
+
+- Royal Court, Court of Appeal and other Jersey judgments: published free of charge for anyone to read by the Jersey Legal Information Board at https://www.jerseylaw.je/judgments/ (unreported judgments). The Board's copyright page (https://www.jerseylaw.je/Pages/copyright.aspx) offers Jersey legislation under the Open States Assembly Licence (OSAL-J) v.1 and states that, except as provided there, all rights of the owners of copyright material published on jerseylaw.je are reserved; it offers no licence for judgments.
+- Privy Council judgments: published by the Judicial Committee of the Privy Council at https://www.jcpc.uk/ under the Open Government Licence v3.0 (https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/). Contains public sector information licensed under the Open Government Licence v3.0.
+
+They are reproduced unchanged, as public court records, with the source named in each file and commit (`Source:`), for free, non-commercial public access. Protected matters are left out (see README). Rights holders who want a judgment removed can open an issue.

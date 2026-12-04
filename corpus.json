@@ -1,0 +1,11 @@
+{
+  "path": "jersey/national/caselaw",
+  "name": "Jersey: case law",
+  "language": "en",
+  "kind": "judgments",
+  "history": "in-force",
+  "in_force_trailer": "In-force",
+  "corpus": "je/national/caselaw",
+  "coverage": "7,748 judgments of the Royal Court and Court of Appeal of Jersey (Jersey Legal Information Board) and of the Privy Council on appeal from Jersey, one file and one commit each, dated the day of judgment",
+  "record_note": "Court decisions, not laws. Published by Lexifina for free, non-commercial public access, with the source named. The terms the decisions are reused under are in LICENSE."
+}
